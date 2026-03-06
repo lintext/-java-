@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="users1" class="com.springPrj1.pojo.Users">
+    <property name="id" value="112"> </property>
+    <property name="username" value="张四"> </property>
+    <property name="password" value="123456"> </property>
+    <property name="sex" value="man"> </property>
+    <property name="age" value="999"> </property>
+    <property name="email" value="zhangsi@163.com"> </property>
+</bean>
+    <bean id="users2" class="com.springPrj1.pojo.Users">
+        <property name="id" value="113"> </property>
+        <property name="username" value="张六"> </property>
+        <property name="password" value="123456"> </property>
+        <property name="sex" value="man"> </property>
+        <property name="age" value="666"> </property>
+        <property name="email" value="zhangliu@163.com"> </property>
+    </bean>
+</beans>

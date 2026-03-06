@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+这是我的主页3333333333333333333
+
+<a th:href="login">登录</a>
+
+
+<fieldset>
+    <a th:href="@{'/eat?name='+土地公}">检测谁偷吃人参果</a><br>
+    <a th:href="@{/eat2(name='八戒',sex='男')}">检测谁偷吃人参果2</a><br>
+    <a th:href="@{/eat3/10/沙僧}">检测谁偷吃人参果3</a>
+</fieldset>
+
+
+<fieldset>
+    <a th:href="@{'/eat?name='+孙悟空}">谁偷吃了人参果</a>
+</fieldset>
+
+
+<fieldset>
+    <a href="sWKMvc?name=孙悟空">孙悟空sWKMvc</a>
+    <form action="sWKMvc" method="post">
+        <input type="text" name="username">
+        <input type="submit" value="提交">
+    </form>
+</fieldset>
+
+
+
+<a href="show">show</a>
+---------------------------
+<a href="show2">show2</a>
+<form action="show2" method="post">
+    <input type="text" name="username">
+    <input type="submit" value="提交">
+</form>
+
+
+<fieldset>
+<a th:href="@{/show}">请求show2</a><br>
+    </fieldset>
+
+
+</body>
+</html>
